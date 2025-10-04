@@ -1,0 +1,37 @@
+Tic-Tac-Toe log: new game, N=3
+
+Start: Two players
+. . .
+. . .
+. . .
+
+Move: X to 1,1
+X . .
+. . .
+. . .
+
+Move: O to 1,2
+X O .
+. . .
+. . .
+
+Move: X to 2,2
+X O .
+. X .
+. . .
+
+Move: O to 2,3
+X O .
+. X O
+. . .
+
+Move: X to 3,3
+X O .
+. X O
+. . X
+
+Result: Player 1 (X) wins
+X O .
+. X O
+. . X
+
